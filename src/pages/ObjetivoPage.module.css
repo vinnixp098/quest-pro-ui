@@ -1,0 +1,86 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+.header { margin-bottom: 4px; }
+.title { font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+.sub { color: var(--text-secondary); font-size: 14px; }
+
+.currentCard {
+  background: linear-gradient(135deg, rgba(16,185,129,0.08), rgba(59,130,246,0.08));
+  border: 1px solid rgba(16,185,129,0.3);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.currentLabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.currentExam { font-size: 20px; font-weight: 800; color: var(--accent-green); margin-bottom: 6px; }
+.currentDetails { display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--text-secondary); }
+
+.formCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cardTitle { font-size: 16px; font-weight: 700; margin-bottom: 20px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.group { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+
+.input,
+.select {
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.input:focus,
+.select:focus { border-color: var(--accent-blue); }
+
+.actions { display: flex; gap: 12px; }
+
+.infoCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.infoTitle { font-size: 14px; font-weight: 700; margin-bottom: 12px; color: var(--text-secondary); }
+
+.infoList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.infoList li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding-left: 16px;
+  position: relative;
+}
+
+.infoList li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-green);
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+}

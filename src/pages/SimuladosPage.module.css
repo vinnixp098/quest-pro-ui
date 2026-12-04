@@ -1,0 +1,79 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.title { font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+.sub { color: var(--text-secondary); font-size: 14px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.formCard,
+.infoCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cardTitle { font-size: 16px; font-weight: 700; margin-bottom: 20px; }
+
+.steps { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
+
+.step {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.stepNum {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-green), var(--accent-blue));
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step strong { display: block; font-size: 14px; margin-bottom: 2px; }
+.step p { font-size: 13px; color: var(--text-secondary); }
+
+.xpInfo {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.xpTitle { font-size: 13px; font-weight: 700; margin-bottom: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.xpRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.xpRow:last-child { border-bottom: none; }
+
+.xpVal { font-weight: 700; color: var(--accent-green); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,94 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.title { font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+.sub { color: var(--text-secondary); font-size: 14px; }
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.summaryCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summaryVal { font-size: 28px; font-weight: 800; }
+.summaryLabel { font-size: 12px; color: var(--text-muted); }
+
+.sectionTitle { font-size: 16px; font-weight: 700; margin-bottom: 14px; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.itemWrong { border-left: 3px solid var(--accent-red); }
+.itemCorrect { border-left: 3px solid var(--accent-green); }
+
+.itemMeta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.itemSubject { font-size: 13px; font-weight: 600; color: var(--accent-purple); }
+.itemDate { font-size: 12px; color: var(--text-muted); }
+
+.itemBadge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.badgeWrong { background: rgba(239,68,68,0.15); color: var(--accent-red); }
+.badgeCorrect { background: rgba(16,185,129,0.15); color: var(--accent-green); }
+
+.itemText { font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 8px; }
+
+.itemFooter { display: flex; gap: 12px; }
+.itemInterval { font-size: 11px; color: var(--text-muted); }
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 60px 20px;
+  text-align: center;
+}
+.emptyIcon { font-size: 56px; }
+.empty h3 { font-size: 20px; font-weight: 700; }
+.empty p { color: var(--text-muted); font-size: 14px; }
+
+.legend {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.legendTitle { font-size: 14px; font-weight: 700; margin-bottom: 14px; color: var(--text-secondary); }
+
+.legendGrid { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.legendItem { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); }
+
+.legendBadge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .summary { grid-template-columns: repeat(2, 1fr); }
+}

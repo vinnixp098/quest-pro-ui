@@ -1,0 +1,80 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+.header { margin-bottom: 4px; }
+.title { font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+.sub { color: var(--text-secondary); font-size: 14px; }
+
+.topRow {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.scoreCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.scoreLabel { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.scoreVal { font-size: 56px; font-weight: 800; color: var(--accent-blue); line-height: 1; }
+.scoreMax { font-size: 16px; color: var(--text-muted); margin-bottom: 12px; }
+.scoreNote { font-size: 11px; color: var(--text-muted); margin-top: 10px; line-height: 1.4; }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statVal { font-size: 26px; font-weight: 800; }
+.statLabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cardTitle { font-size: 16px; font-weight: 700; margin-bottom: 18px; }
+
+.disciplineList { display: flex; flex-direction: column; gap: 14px; }
+
+.discRow { display: flex; align-items: center; gap: 14px; }
+.discInfo { min-width: 200px; }
+.discName { display: block; font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.discStat { font-size: 12px; color: var(--text-secondary); }
+.discBar { flex: 1; }
+.discAlert { font-size: 12px; color: var(--accent-orange); white-space: nowrap; }
+.discGood { font-size: 12px; color: var(--accent-green); white-space: nowrap; }
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 60px 20px;
+  text-align: center;
+}
+.emptyIcon { font-size: 56px; }
+.empty h3 { font-size: 20px; font-weight: 700; }
+.empty p { color: var(--text-muted); font-size: 14px; }
+
+@media (max-width: 900px) {
+  .topRow { grid-template-columns: 1fr; }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
